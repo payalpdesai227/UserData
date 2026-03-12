@@ -10,12 +10,14 @@ import CoreData
 
 @main
 struct UserDataApp: App {
-    let persistenceController = PersistenceController.shared
-
     var body: some Scene {
+        let apiClient = APIClient()
+        let repository = UserRepository(apiClient: apiClient)
+        let useCase = FetchUsersUseCase(repository: repository)
+        let viewModel = UserViewModel(fetchUsersUseCase: useCase)
+        
         WindowGroup {
-            ContentView()
-                .environment(\.managedObjectContext, persistenceController.container.viewContext)
+            ContentView(viewModel: viewModel)
         }
     }
 }

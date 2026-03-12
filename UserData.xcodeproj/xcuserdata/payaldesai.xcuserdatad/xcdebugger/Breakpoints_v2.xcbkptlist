@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Bucket
+   uuid = "8A1DD485-7845-4A70-A9B1-399C00DCF9B2"
+   type = "1"
+   version = "2.0">
+   <Breakpoints>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "C6534B2E-9024-4E10-B463-C0B28E46A917"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "UserData/Services/UserRepository.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "37"
+            endingLineNumber = "37"
+            landmarkName = "getUsers()"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "C6534B2E-9024-4E10-B463-C0B28E46A917 - 5f9cc2390fc81d7b"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(1) suspend resume partial function for UserData.UserRepository2.getUsers() async throws -&gt; Swift.Array&lt;UserData.User&gt;"
+                  moduleName = "UserData.debug.dylib"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/payaldesai/Documents/XcodeProject2026/UserData/UserData/Services/UserRepository.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "37"
+                  endingLineNumber = "37">
+               </Location>
+               <Location
+                  uuid = "C6534B2E-9024-4E10-B463-C0B28E46A917 - bf0cd72dc9e932e4"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(2) await resume partial function for UserData.UserRepository2.getUsers() async throws -&gt; Swift.Array&lt;UserData.User&gt;"
+                  moduleName = "UserData.debug.dylib"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/payaldesai/Documents/XcodeProject2026/UserData/UserData/Services/UserRepository.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "37"
+                  endingLineNumber = "37">
+               </Location>
+               <Location
+                  uuid = "C6534B2E-9024-4E10-B463-C0B28E46A917 - a5ed8dfc87ce3b7e"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(4) suspend resume partial function for UserData.UserRepository2.getUsers() async throws -&gt; Swift.Array&lt;UserData.User&gt;"
+                  moduleName = "UserData.debug.dylib"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/payaldesai/Documents/XcodeProject2026/UserData/UserData/Services/UserRepository.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "37"
+                  endingLineNumber = "37">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "4F4D7ACA-2095-4A53-BD6D-508A7E74162D"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "UserData/Services/UserRepository.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "21"
+            endingLineNumber = "21"
+            landmarkName = "init(apiClient:)"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "4F4D7ACA-2095-4A53-BD6D-508A7E74162D - e0df48eafcd8f68e"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "UserData.UserRepository.__allocating_init(apiClient: UserData.APIClientProtocol) -&gt; UserData.UserRepository"
+                  moduleName = "UserData.debug.dylib"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/payaldesai/Documents/XcodeProject2026/UserData/UserData/Services/UserRepository.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "0"
+                  endingLineNumber = "0">
+               </Location>
+               <Location
+                  uuid = "4F4D7ACA-2095-4A53-BD6D-508A7E74162D - 6fd6c4f232a08965"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "UserData.UserRepository.init(apiClient: UserData.APIClientProtocol) -&gt; UserData.UserRepository"
+                  moduleName = "UserData.debug.dylib"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/payaldesai/Documents/XcodeProject2026/UserData/UserData/Services/UserRepository.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "21"
+                  endingLineNumber = "21">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "169C2A7F-0947-4DB8-AFE6-FCA841F0FBA1"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "UserData/Services/UserRepository.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "31"
+            endingLineNumber = "31"
+            landmarkName = "UserRepository2"
+            landmarkType = "3">
+            <Locations>
+               <Location
+                  uuid = "169C2A7F-0947-4DB8-AFE6-FCA841F0FBA1 - 676369eba2cedee0"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "UserData.UserRepository2.__allocating_init(apiClient: UserData.APIClientProtocol) -&gt; UserData.UserRepository2"
+                  moduleName = "UserData.debug.dylib"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/payaldesai/Documents/XcodeProject2026/UserData/UserData/Services/UserRepository.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "0"
+                  endingLineNumber = "0">
+               </Location>
+               <Location
+                  uuid = "169C2A7F-0947-4DB8-AFE6-FCA841F0FBA1 - 5b18d9f091001335"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "UserData.UserRepository2.init(apiClient: UserData.APIClientProtocol) -&gt; UserData.UserRepository2"
+                  moduleName = "UserData.debug.dylib"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/payaldesai/Documents/XcodeProject2026/UserData/UserData/Services/UserRepository.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "32"
+                  endingLineNumber = "32">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+   </Breakpoints>
+</Bucket>
